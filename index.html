@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mama Mia 🖤</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Metal+Mania&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink:#ff2e93; --hot:#ff5fb0; --soft:#ffc2e2; --black:#0a0a0b; --ink:#151317;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{
+    background:
+      radial-gradient(ellipse at top, #2a0b1c 0%, transparent 60%),
+      radial-gradient(ellipse at bottom, #1b0612 0%, transparent 60%),
+      var(--black);
+    color:#f5e9f0; font-family:'Special Elite', 'Courier New', monospace;
+    overflow-x:hidden; min-height:100vh;
+  }
+  /* floating background icons */
+  .floaters{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+  .floaters span{position:absolute;bottom:-60px;font-size:28px;opacity:.18;animation:rise linear infinite}
+  @keyframes rise{to{transform:translateY(-115vh) rotate(360deg)}}
+
+  section{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 20px;text-align:center}
+
+  /* ---------- HEADLINE ---------- */
+  h1.goth{
+    font-family:'UnifrakturMaguntia', serif; font-weight:400;
+    font-size:clamp(48px, 10vw, 120px); line-height:1.02;
+    color:var(--pink);
+    text-shadow:0 0 6px #000, 3px 3px 0 #000, 0 0 22px rgba(255,46,147,.75), 0 0 48px rgba(255,46,147,.45);
+    animation:flicker 5s infinite;
+  }
+  h1.goth .black{
+    color:#0a0a0b; -webkit-text-stroke:2px var(--pink);
+    text-shadow:0 0 18px rgba(255,46,147,.8);
+  }
+  @keyframes flicker{0%,92%,100%{opacity:1}93%{opacity:.55}94%{opacity:1}96%{opacity:.7}97%{opacity:1}}
+  .sub{margin-top:14px;font-family:'Metal Mania',cursive;font-size:clamp(18px,3vw,28px);color:var(--soft);letter-spacing:2px}
+  .belle{margin-top:8px;font-size:15px;color:#d9a7c4;letter-spacing:3px;text-transform:uppercase}
+
+  /* ---------- CAKE ---------- */
+  .cake-wrap{margin-top:40px;position:relative;width:300px;height:290px}
+  .plate{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:300px;height:26px;border-radius:50%;background:linear-gradient(#cfcfd4,#7d7d86);box-shadow:0 10px 30px rgba(255,46,147,.25)}
+  .tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:14px 14px 10px 10px}
+  .tier.bottom{bottom:14px;width:250px;height:100px;background:linear-gradient(90deg,#111,#2a2a2e 50%,#111)}
+  .tier.top{bottom:110px;width:180px;height:80px;background:linear-gradient(90deg,#d81b7a,var(--pink) 50%,#d81b7a)}
+  .drip{position:absolute;top:0;left:0;right:0;height:30px;border-radius:14px 14px 0 0}
+  .tier.bottom .drip{background:radial-gradient(circle at 10% 100%,transparent 0 0) ,var(--pink);
+    -webkit-mask:radial-gradient(14px 18px at 14px 22px,#000 98%,transparent) 0 0/28px 40px repeat-x, linear-gradient(#000 0 14px,transparent 0);
+            mask:radial-gradient(14px 18px at 14px 22px,#000 98%,transparent) 0 0/28px 40px repeat-x, linear-gradient(#000 0 14px,transparent 0)}
+  .tier.top .drip{background:#111;
+    -webkit-mask:radial-gradient(11px 16px at 11px 18px,#000 98%,transparent) 0 0/22px 36px repeat-x, linear-gradient(#000 0 12px,transparent 0);
+            mask:radial-gradient(11px 16px at 11px 18px,#000 98%,transparent) 0 0/22px 36px repeat-x, linear-gradient(#000 0 12px,transparent 0)}
+  .tier-text{position:absolute;bottom:14px;left:0;right:0;font-family:'UnifrakturMaguntia',serif;font-size:28px;color:var(--pink);text-shadow:0 0 8px rgba(255,46,147,.6)}
+  .tier.top .tier-text{color:#111;text-shadow:none;font-size:22px;bottom:10px}
+  .studs{position:absolute;bottom:4px;left:12px;right:12px;display:flex;justify-content:space-between}
+  .studs i{width:8px;height:8px;background:#c9c9cf;transform:rotate(45deg);box-shadow:0 0 4px #fff}
+  .candles{position:absolute;bottom:190px;left:50%;transform:translateX(-50%);display:flex;gap:18px}
+  .candle{position:relative;width:12px;height:56px;border-radius:3px;cursor:pointer;
+    background:repeating-linear-gradient(45deg,#111 0 6px,var(--pink) 6px 12px)}
+  .candle::before{content:"";position:absolute;top:-8px;left:5px;width:2px;height:9px;background:#333}
+  .flame{position:absolute;top:-36px;left:50%;width:16px;height:28px;margin-left:-8px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+    background:radial-gradient(ellipse at 50% 80%,#fff 0 18%,#ffd36b 30%,#ff7a2e 60%,rgba(255,46,147,.0) 75%);
+    filter:drop-shadow(0 0 10px #ffb347) drop-shadow(0 0 22px rgba(255,46,147,.7));
+    transform-origin:50% 90%;animation:flame .18s ease-in-out infinite alternate}
+  @keyframes flame{from{transform:scale(1,1) rotate(-2deg)}to{transform:scale(.92,1.08) rotate(2deg)}}
+  .candle.out .flame{display:none}
+  .candle.out::after{content:"";position:absolute;top:-40px;left:2px;width:8px;height:30px;border-radius:50%;
+    background:rgba(200,200,200,.35);filter:blur(3px);animation:smoke 1.6s ease-out forwards}
+  @keyframes smoke{to{transform:translateY(-40px) scale(2);opacity:0}}
+  .cake-title{margin-top:34px;font-family:'Metal Mania',cursive;font-size:clamp(22px,4vw,34px);color:var(--pink);text-shadow:2px 2px 0 #000,0 0 14px rgba(255,46,147,.6)}
+  .tier-text.seventeen{font-size:54px;bottom:6px;line-height:1}
+  .cake-wrap{margin-top:10px !important}
+  .hint{margin-top:18px;font-size:14px;color:#b88aa6}
+  .wish{min-height:28px;margin-top:6px;font-family:'Metal Mania';font-size:22px;color:var(--pink)}
+
+  .scroll-cue{margin-top:40px;font-size:13px;color:#9b7d8f;letter-spacing:3px;animation:bob 1.6s infinite}
+  @keyframes bob{50%{transform:translateY(8px)}}
+
+  /* ---------- GIFTS ---------- */
+  .gift-title{font-family:'Metal Mania',cursive;font-size:clamp(28px,5vw,48px);color:var(--pink);text-shadow:2px 2px 0 #000,0 0 18px rgba(255,46,147,.6)}
+  .gift-title.goth{font-family:'UnifrakturMaguntia',serif}
+  .gift-sub{margin-top:8px;color:#d9a7c4;font-size:15px}
+  .gift{position:relative;width:220px;height:230px;margin:40px auto 0;cursor:pointer;transition:transform .2s}
+  .gift:hover{transform:scale(1.04)}
+  .gift:not(.open):hover{animation:wiggle .5s ease-in-out infinite}
+  .gift.shaking{animation:shake .12s linear infinite !important}
+  @keyframes wiggle{25%{transform:rotate(-3deg) scale(1.04)}75%{transform:rotate(3deg) scale(1.04)}}
+  @keyframes shake{25%{transform:translate(-5px,2px) rotate(-4deg)}75%{transform:translate(5px,-2px) rotate(4deg)}}
+  .box{position:absolute;bottom:0;left:10px;width:200px;height:160px;border-radius:6px;box-shadow:0 20px 40px rgba(0,0,0,.6),0 0 40px rgba(255,46,147,.25)}
+  .lid{position:absolute;bottom:150px;left:0;width:220px;height:46px;border-radius:6px;z-index:3;transition:transform .9s cubic-bezier(.2,.9,.3,1.3),opacity .9s}
+  .box::after,.lid::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:30px;margin-left:-15px}
+  .bow{position:absolute;bottom:16px;left:50%;width:150px;height:88px;transform:translateX(-50%);z-index:2;
+    filter:drop-shadow(0 3px 3px rgba(0,0,0,.45))}
+  .bow svg{width:100%;height:100%;overflow:visible}
+  .bow .loop,.bow .tail,.bow .knot{fill:var(--bow);stroke:var(--bow-line);stroke-width:1.4;stroke-linejoin:round}
+  .bow .fold{fill:var(--bow-dark)}
+  .bow .shine{fill:none;stroke:var(--bow-shine);stroke-width:2.2;stroke-linecap:round;opacity:.7}
+  #gift1{--bow:#141216;--bow-dark:#000;--bow-line:#ffd6ec;--bow-shine:#ff8cc6}
+  #gift2{--bow:var(--pink);--bow-dark:#a80c5a;--bow-line:#ffd6ec;--bow-shine:#ffe1f0}
+  .gift .tag{position:absolute;right:-8px;bottom:60px;z-index:4;background:#f3e6ea;color:#111;font-size:12px;padding:4px 8px;transform:rotate(12deg);border-radius:3px;box-shadow:2px 2px 0 #000}
+  /* gift 1: pink box, black ribbon */
+  #gift1 .box,#gift1 .lid{background:linear-gradient(135deg,var(--pink),#c2116b)}
+  #gift1 .box::after,#gift1 .lid::after{background:#111;box-shadow:inset 0 0 0 1.5px #ffd6ec,0 0 0 .5px #ffd6ec}
+  /* gift 2: black box, pink ribbon, skull pattern */
+  #gift2 .box,#gift2 .lid{background:#141216 radial-gradient(circle,rgba(255,46,147,.25) 2px,transparent 3px) 0 0/22px 22px}
+  #gift2 .box::after,#gift2 .lid::after{background:var(--pink)}
+  .gift.open{cursor:default;transform:none}
+  .gift.open .lid{transform:translate(-160px,-260px) rotate(-60deg);opacity:0}
+  .gift.open .tag{opacity:0;transition:opacity .3s}
+  .click-me{margin-top:16px;font-size:14px;color:var(--soft);letter-spacing:2px;animation:pulse 1.2s infinite}
+  @keyframes pulse{50%{opacity:.35}}
+
+  /* ---------- TICKETS ---------- */
+  .got-tix{display:none;margin-top:34px;font-family:'Metal Mania',cursive;font-weight:700;font-size:clamp(34px,7vw,68px);line-height:1.05;
+    color:var(--pink);-webkit-text-stroke:1px #000;letter-spacing:2px;scroll-margin-top:40px;
+    text-shadow:4px 4px 0 #000,0 0 20px rgba(255,46,147,.9),0 0 46px rgba(255,46,147,.6)}
+  .got-tix.show{display:block;animation:slam .7s cubic-bezier(.2,1.6,.4,1) both,throb 1.1s ease-in-out .8s infinite}
+  @keyframes slam{from{transform:scale(3) rotate(-8deg);opacity:0}to{transform:scale(1) rotate(-2deg);opacity:1}}
+  @keyframes throb{0%,100%{transform:scale(1) rotate(-2deg)}50%{transform:scale(1.06) rotate(-2deg)}}
+  .tickets{display:none;flex-wrap:wrap;gap:24px;justify-content:center;margin-top:30px;perspective:900px}
+  .tickets.show{display:flex}
+  /* wrapper carries the glow + entrance animation; the ticket itself is masked for perforations */
+  .tk-wrap{animation:pop .9s cubic-bezier(.2,1.4,.4,1) both;
+    filter:drop-shadow(0 0 1px var(--pink)) drop-shadow(0 0 1px var(--pink)) drop-shadow(0 0 20px rgba(255,46,147,.55)) drop-shadow(0 18px 22px rgba(0,0,0,.6))}
+  .tk-wrap:nth-child(2){animation-delay:.25s}
+  .ticket{--stub:120px;display:flex;width:min(560px,92vw);min-height:190px;border-radius:6px;overflow:hidden;text-align:left;
+    -webkit-mask:
+      radial-gradient(circle 5px at 0 50%,transparent 97%,#000) 0 0/100% 16px repeat-y,
+      radial-gradient(circle 5px at 100% 50%,transparent 97%,#000) 0 0/100% 16px repeat-y,
+      radial-gradient(circle 14px at calc(100% - var(--stub)) 0,transparent 97%,#000) 0 0/100% 100% no-repeat,
+      radial-gradient(circle 14px at calc(100% - var(--stub)) 100%,transparent 97%,#000) 0 0/100% 100% no-repeat;
+    -webkit-mask-composite:source-in;
+    mask:
+      radial-gradient(circle 5px at 0 50%,transparent 97%,#000) 0 0/100% 16px repeat-y,
+      radial-gradient(circle 5px at 100% 50%,transparent 97%,#000) 0 0/100% 16px repeat-y,
+      radial-gradient(circle 14px at calc(100% - var(--stub)) 0,transparent 97%,#000) 0 0/100% 100% no-repeat,
+      radial-gradient(circle 14px at calc(100% - var(--stub)) 100%,transparent 97%,#000) 0 0/100% 100% no-repeat;
+    mask-composite:intersect}
+  .t-main{padding-left:28px !important}
+  @keyframes pop{from{transform:translateY(120px) rotateX(70deg) scale(.4);opacity:0}to{transform:none;opacity:1}}
+  .t-main{flex:1;padding:18px 22px;background:linear-gradient(135deg,#111 0%,#1d0d16 100%);position:relative}
+  .t-main::after{content:"";position:absolute;right:0;top:10px;bottom:10px;border-right:3px dashed rgba(255,46,147,.6)}
+  .t-admit{font-size:11px;letter-spacing:4px;color:var(--soft)}
+  .t-band{font-family:'Metal Mania',cursive;font-size:clamp(34px,7vw,52px);color:var(--pink);line-height:1;margin:6px 0 2px;text-shadow:0 0 14px rgba(255,46,147,.6)}
+  .t-with{font-size:13px;color:#ccc;letter-spacing:2px}
+  .t-with b{font-family:'Metal Mania';font-size:22px;color:#fff;letter-spacing:1px;font-weight:400}
+  .t-tour{margin-top:6px;font-size:12px;letter-spacing:2px;color:var(--soft);text-transform:uppercase}
+  .t-info{display:flex;gap:18px;margin-top:12px;font-size:12px;color:#d7c3cf;flex-wrap:wrap}
+  .t-info div span{display:block;font-size:10px;color:#8f7484;letter-spacing:2px}
+  .t-stub{width:var(--stub);background:var(--pink);color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;gap:8px}
+  .t-stub .no{font-size:11px;letter-spacing:2px;writing-mode:vertical-rl;transform:rotate(180deg)}
+  .barcode{width:70px;height:60px;background:repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 4px,#111 4px 5px,transparent 5px 8px,#111 8px 11px,transparent 11px 12px)}
+  .ticket.staind .t-main{background:linear-gradient(135deg,#0e0e10 0%,#191619 100%)}
+  .ticket.staind .t-stub{background:#e8e8ea}
+  .now-playing{margin-top:22px;font-size:14px;color:var(--soft);min-height:20px}
+  .now-playing .eq{display:inline-flex;gap:3px;height:14px;align-items:flex-end;margin-right:8px;vertical-align:middle}
+  .now-playing .eq i{width:3px;background:var(--pink);animation:eq .5s ease-in-out infinite alternate}
+  .now-playing .eq i:nth-child(2){animation-delay:.15s}.now-playing .eq i:nth-child(3){animation-delay:.3s}.now-playing .eq i:nth-child(4){animation-delay:.1s}
+  @keyframes eq{from{height:3px}to{height:14px}}
+  .yt{display:inline-block;margin-top:12px;padding:10px 18px;border:2px solid var(--pink);border-radius:30px;color:var(--pink);text-decoration:none;font-size:14px}
+  .yt:hover{background:var(--pink);color:#111}
+
+  /* reveal on scroll */
+  .reveal{opacity:0;transform:translateY(60px);transition:opacity 1s,transform 1s}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- SPICY FOOTER ---------- */
+  .spice{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+  .card{background:#141114;border:1px solid rgba(255,46,147,.4);border-radius:12px;padding:18px 22px;width:230px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+  .card:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 0 24px rgba(255,46,147,.45)}
+  .card .big{font-size:44px}
+  .card h3{font-family:'Metal Mania';font-weight:400;color:var(--pink);font-size:22px;margin:6px 0}
+  .card p{font-size:13px;color:#cdb5c3}
+  .meter{height:10px;background:#2a1820;border-radius:5px;margin-top:10px;overflow:hidden}
+  .meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffb347,#ff2e2e,var(--pink));transition:width 1.2s}
+  .sign{margin-top:50px;font-family:'UnifrakturMaguntia';font-size:34px;color:var(--pink)}
+
+  .mute{position:fixed;right:16px;bottom:16px;z-index:50;background:#111;color:var(--pink);border:2px solid var(--pink);border-radius:30px;padding:8px 14px;font-family:inherit;cursor:pointer;display:none}
+  .mute.show{display:block}
+  .confetti{position:fixed;top:-40px;z-index:40;pointer-events:none;font-size:24px;animation:fall linear forwards}
+  @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style>
+</head>
+<body>
+
+<div class="floaters" id="floaters"></div>
+
+<!-- ================= HERO ================= -->
+<section id="hero">
+  <h1 class="goth">Happy Birthday<br><span class="black">Mama</span> Mia</h1>
+  <div class="sub">🖤 stay heavy. stay sweet. stay spicy. 🖤</div>
+
+  <div class="cake-title">Blow Out Your Candles and Make a Wish</div>
+  <div class="cake-wrap">
+    <div class="candles" id="candles">
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+    </div>
+    <div class="tier top"><div class="drip"></div><div class="tier-text">Mia</div></div>
+    <div class="tier bottom"><div class="drip"></div><div class="tier-text seventeen">17</div><div class="studs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="plate"></div>
+  </div>
+  <div class="hint">Tap each candle to blow them out 🕯️</div>
+  <div class="wish" id="wish"></div>
+
+  <div class="gift-title" style="margin-top:50px">You've got a gift…</div>
+  <div class="gift" id="gift1" role="button" aria-label="Open gift">
+    <div class="lid"><div class="bow"><svg viewBox="0 0 150 88" aria-hidden="true">
+      <path class="tail" d="M68 56 C 60 66, 50 76, 40 88 L 51 83 L 56 88 C 62 76, 68 66, 73 58 Z"/>
+      <path class="tail" d="M82 56 C 90 66, 100 76, 110 88 L 99 83 L 94 88 C 88 76, 82 66, 77 58 Z"/>
+      <path class="loop" d="M75 52 C 56 22, 18 2, 9 24 C 2 42, 34 62, 75 58 Z"/>
+      <path class="fold" d="M75 54 C 58 38, 34 28, 26 34 C 36 44, 56 54, 75 56 Z"/>
+      <path class="shine" d="M18 24 C 24 14, 40 16, 52 26"/>
+      <path class="loop" d="M75 52 C 94 22, 132 2, 141 24 C 148 42, 116 62, 75 58 Z"/>
+      <path class="fold" d="M75 54 C 92 38, 116 28, 124 34 C 114 44, 94 54, 75 56 Z"/>
+      <path class="shine" d="M132 24 C 126 14, 110 16, 98 26"/>
+      <rect class="knot" x="65" y="45" width="20" height="18" rx="6"/>
+    </svg></div></div>
+    <div class="box"></div>
+    <div class="tag">To: Mia 🖤</div>
+  </div>
+  <div class="click-me" id="click1">✦ Tap 3x to Open Your Gift ✦</div>
+
+  <div class="got-tix" id="got1">YOU'VE GOT TICKETS!!</div>
+  <div class="tickets" id="tickets1">
+    <div class="tk-wrap"><div class="ticket">
+      <div class="t-main">
+        <div class="t-admit">ADMIT ONE • LIVE IN CONCERT</div>
+        <div class="t-band">DEFTONES</div>
+        <div class="t-with">featuring <b>KNOCKED LOOSE</b></div>
+        <div class="t-tour cfg-deftones-tour"></div>
+        <div class="t-info">
+          <div><span>DATE</span><b class="cfg-deftones-date"></b></div>
+          <div><span>VENUE</span><b class="cfg-deftones-venue"></b></div>
+          <div><span>GUEST OF</span>MAMA MIA</div>
+        </div>
+      </div>
+      <div class="t-stub"><div class="barcode"></div><div class="no">Nº 0001</div></div>
+    </div></div>
+    <div class="tk-wrap"><div class="ticket">
+      <div class="t-main">
+        <div class="t-admit">ADMIT ONE • PLUS ONE</div>
+        <div class="t-band">DEFTONES</div>
+        <div class="t-with">featuring <b>KNOCKED LOOSE</b></div>
+        <div class="t-tour cfg-deftones-tour"></div>
+        <div class="t-info">
+          <div><span>DATE</span><b class="cfg-deftones-date"></b></div>
+          <div><span>VENUE</span><b class="cfg-deftones-venue"></b></div>
+          <div><span>SECTION</span>MOSH READY</div>
+        </div>
+      </div>
+      <div class="t-stub"><div class="barcode"></div><div class="no">Nº 0002</div></div>
+    </div></div>
+  </div>
+  <div class="now-playing" id="np1"></div>
+
+  <div class="scroll-cue" id="cue" style="visibility:hidden">▼ keep scrolling ▼</div>
+</section>
+
+<!-- ================= GIFT 2 ================= -->
+<section id="more" class="reveal">
+  <div class="gift-title goth">Oh Wait, What's This?…</div>
+  <div class="gift-title" style="margin-top:6px">There's More!</div>
+  <div class="gift" id="gift2" role="button" aria-label="Open second gift">
+    <div class="lid"><div class="bow"><svg viewBox="0 0 150 88" aria-hidden="true">
+      <path class="tail" d="M68 56 C 60 66, 50 76, 40 88 L 51 83 L 56 88 C 62 76, 68 66, 73 58 Z"/>
+      <path class="tail" d="M82 56 C 90 66, 100 76, 110 88 L 99 83 L 94 88 C 88 76, 82 66, 77 58 Z"/>
+      <path class="loop" d="M75 52 C 56 22, 18 2, 9 24 C 2 42, 34 62, 75 58 Z"/>
+      <path class="fold" d="M75 54 C 58 38, 34 28, 26 34 C 36 44, 56 54, 75 56 Z"/>
+      <path class="shine" d="M18 24 C 24 14, 40 16, 52 26"/>
+      <path class="loop" d="M75 52 C 94 22, 132 2, 141 24 C 148 42, 116 62, 75 58 Z"/>
+      <path class="fold" d="M75 54 C 92 38, 116 28, 124 34 C 114 44, 94 54, 75 56 Z"/>
+      <path class="shine" d="M132 24 C 126 14, 110 16, 98 26"/>
+      <rect class="knot" x="65" y="45" width="20" height="18" rx="6"/>
+    </svg></div></div>
+    <div class="box"></div>
+    <div class="tag">Mia 💀</div>
+  </div>
+  <div class="click-me" id="click2">✦ Tap 3x to Open Your Gift ✦</div>
+
+  <div class="got-tix" id="got2">YOU'VE GOT MORE TICKETS!!</div>
+  <div class="tickets" id="tickets2">
+    <div class="tk-wrap"><div class="ticket staind">
+      <div class="t-main">
+        <div class="t-admit">ADMIT ONE • LIVE IN CONCERT</div>
+        <div class="t-band">STAIND</div>
+        <div class="t-with">featuring <b class="cfg-staind-guest"></b></div>
+        <div class="t-tour cfg-staind-tour"></div>
+        <div class="t-info">
+          <div><span>DATE</span><b class="cfg-staind-date"></b></div>
+          <div><span>VENUE</span><b class="cfg-staind-venue"></b></div>
+          <div><span>GUEST OF</span>MAMA MIA</div>
+        </div>
+      </div>
+      <div class="t-stub"><div class="barcode"></div><div class="no">Nº 0003</div></div>
+    </div></div>
+    <div class="tk-wrap"><div class="ticket staind">
+      <div class="t-main">
+        <div class="t-admit">ADMIT ONE • PLUS ONE</div>
+        <div class="t-band">STAIND</div>
+        <div class="t-with">featuring <b class="cfg-staind-guest"></b></div>
+        <div class="t-tour cfg-staind-tour"></div>
+        <div class="t-info">
+          <div><span>DATE</span><b class="cfg-staind-date"></b></div>
+          <div><span>VENUE</span><b class="cfg-staind-venue"></b></div>
+          <div><span>SECTION</span>FRONT &amp; LOUD</div>
+        </div>
+      </div>
+      <div class="t-stub"><div class="barcode"></div><div class="no">Nº 0004</div></div>
+    </div></div>
+  </div>
+  <div class="now-playing" id="np2"></div>
+</section>
+
+<!-- ================= EXTRAS ================= -->
+<section id="extras" class="reveal" style="min-height:80vh">
+  <div class="gift-title">Things That Are Very Mia</div>
+  <div class="spice">
+    <div class="card" id="ramen">
+      <div class="big">🍜🔥</div>
+      <h3>Buldak Level</h3>
+      <p>Tap to check today's spice tolerance.</p>
+      <div class="meter"><i id="meter"></i></div>
+      <p id="spiceTxt" style="margin-top:8px;color:var(--pink)"></p>
+    </div>
+    <div class="card" id="chop">
+      <div class="big">🥢</div>
+      <h3>Her Own Chopsticks</h3>
+      <p>Because borrowed chopsticks just hit different (worse).</p>
+    </div>
+    <div class="card" id="belle">
+      <div class="big">💃</div>
+      <h3>Varsity Belle</h3>
+      <p>High kicks, sharp lines, zero missed counts. Poteet's finest.</p>
+    </div>
+    <div class="card" id="metal">
+      <div class="big">🤘</div>
+      <h3>The Playlist</h3>
+      <p>Deftones • Staind • Alice in Chains • Michael Jackson • and all the '80s bangers.</p>
+    </div>
+  </div>
+  <div class="sign" id="signature"></div>
+</section>
+
+<button class="mute" id="mute">⏸ pause music</button>
+
+<script>
+/* ======== EDIT ME: ticket details & who it's from ======== */
+const CONFIG = {
+  deftonesTour:  "North American Tour 2027",
+  deftonesDate:  "Wed, May 5, 2027 • 7:00 PM",
+  deftonesVenue: "Dos Equis Pavilion • Dallas, TX",
+  staindGuest:   "SEETHER & HOOBASTANK",
+  staindTour:    "The Break The Cycle 25th Anniversary Tour",
+  staindDate:    "Fri, March 19, 2027 • 6:00 PM",
+  staindVenue:   "Dos Equis Pavilion • Dallas, TX",
+  from:          "Happy Birthday Mama Mia, We Love You 🖤",
+  songs: {
+    deftones: "songs/my_own_summer.mp3",
+    staind:   "songs/mudshovel.mp3",
+    crowd:    "songs/crowd.mp3"
+  }
+};
+/* ========================================================= */
+
+const $ = s => document.querySelector(s);
+const fill = (cls, v) => document.querySelectorAll(cls).forEach(e => e.textContent = v);
+fill('.cfg-deftones-date', CONFIG.deftonesDate);
+fill('.cfg-deftones-venue', CONFIG.deftonesVenue);
+fill('.cfg-staind-guest', CONFIG.staindGuest);
+fill('.cfg-deftones-tour', CONFIG.deftonesTour);
+fill('.cfg-staind-tour', CONFIG.staindTour);
+fill('.cfg-staind-date', CONFIG.staindDate);
+fill('.cfg-staind-venue', CONFIG.staindVenue);
+$('#signature').textContent = CONFIG.from;
+
+/* floating background icons */
+const icons = ['🖤','💀','🎸','🤘','🌶️','🥢','🍜','⛓️','🕷️','🩷'];
+const fl = $('#floaters');
+for (let i = 0; i < 22; i++) {
+  const s = document.createElement('span');
+  s.textContent = icons[i % icons.length];
+  s.style.left = Math.random() * 100 + 'vw';
+  s.style.animationDuration = 14 + Math.random() * 18 + 's';
+  s.style.animationDelay = -Math.random() * 30 + 's';
+  s.style.fontSize = 18 + Math.random() * 22 + 'px';
+  fl.appendChild(s);
+}
+
+/* candles */
+const candles = [...document.querySelectorAll('.candle')];
+candles.forEach(c => c.addEventListener('click', () => {
+  c.classList.add('out');
+  if (candles.every(x => x.classList.contains('out'))) {
+    $('#wish').textContent = '✨ make a wish, Mia ✨';
+    confetti(30, ['✨','🖤','🩷']);
+    setTimeout(() => { candles.forEach(x => x.classList.remove('out')); $('#wish').textContent = ''; }, 5000);
+  }
+}));
+
+/* confetti */
+function confetti(n = 70, set = ['🖤','🩷','💀','🎸','🤘','✨','🌶️']) {
+  for (let i = 0; i < n; i++) {
+    const c = document.createElement('div');
+    c.className = 'confetti';
+    c.textContent = set[Math.floor(Math.random() * set.length)];
+    c.style.left = 'calc(' + (Math.random() * 100) + 'vw - 40px)';
+    c.style.fontSize = 16 + Math.random() * 22 + 'px';
+    c.style.animationDuration = 2.5 + Math.random() * 3 + 's';
+    c.style.animationDelay = Math.random() * 1.2 + 's';
+    document.body.appendChild(c);
+    setTimeout(() => c.remove(), 8000);
+  }
+}
+
+/* ---------- audio ---------- */
+let current = null;
+const muteBtn = $('#mute');
+/* Phones (esp. iPhone) only let sound play if it was started by a tap.
+   So the audio is created up front and "unlocked" on her very first tap anywhere,
+   which lets the songs start later even after the gift's shake animation. */
+const tracks = {};
+['deftones', 'staind', 'crowd'].forEach(k => {
+  const a = new Audio(CONFIG.songs[k]); a.preload = 'auto';
+  a.failed = false; a.addEventListener('error', () => { a.failed = true; });
+  tracks[k] = a;
+});
+let actx = null, unlocked = false;
+function unlockAudio() {
+  if (unlocked) return; unlocked = true;
+  Object.values(tracks).forEach(a => {
+    if (a.failed) return;
+    a.muted = true;
+    const p = a.play();
+    if (p) p.then(() => { a.pause(); a.currentTime = 0; a.muted = false; }).catch(() => { a.muted = false; });
+  });
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (AC) { actx = new AC(); if (actx.state === 'suspended') actx.resume(); }
+}
+['touchend', 'pointerdown', 'click', 'keydown'].forEach(ev => document.addEventListener(ev, unlockAudio, { once: true, capture: true }));
+function fadeOut(a, ms = 1500) {
+  if (!a) return;
+  const start = a.volume, steps = 20; let i = 0;
+  const t = setInterval(() => { i++; a.volume = Math.max(0, start * (1 - i / steps)); if (i >= steps) { clearInterval(t); a.pause(); } }, ms / steps);
+}
+function playSong(key, npEl, label, ytQuery) {
+  if (current) fadeOut(current);
+  const a = tracks[key];
+  a.muted = false; a.currentTime = 0; a.volume = 0.9;
+  const fail = () => {
+    npEl.innerHTML = `🎵 ${label}<br><a class="yt" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(ytQuery)}">▶ Play it on YouTube</a>`;
+  };
+  if (a.failed) return fail();
+  a.addEventListener('error', fail, { once: true });
+  a.play().then(() => {
+    current = a;
+    npEl.innerHTML = `<span class="eq"><i></i><i></i><i></i><i></i></span>Now playing: ${label}`;
+    muteBtn.classList.add('show'); muteBtn.textContent = '⏸ pause music';
+  }).catch(fail);
+}
+muteBtn.addEventListener('click', () => {
+  if (!current) return;
+  if (current.paused) { current.volume = 0.9; current.play(); muteBtn.textContent = '⏸ pause music'; }
+  else { current.pause(); muteBtn.textContent = '▶ play music'; }
+});
+
+/* synthesized concert crowd cheer (used if songs/crowd.mp3 isn't there) */
+function synthCheer(duration = 7) {
+  const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+  const ctx = actx || new AC(); if (ctx.state === 'suspended') ctx.resume();
+  const now = ctx.currentTime;
+  const buf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate), d = buf.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  const master = ctx.createGain(); master.gain.value = 0.9; master.connect(ctx.destination);
+  // roar of the crowd
+  const roar = ctx.createBufferSource(); roar.buffer = buf; roar.loop = true;
+  const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 900; bp.Q.value = 0.5;
+  const rg = ctx.createGain();
+  rg.gain.setValueAtTime(0, now); rg.gain.linearRampToValueAtTime(0.5, now + 1.2);
+  rg.gain.setValueAtTime(0.5, now + duration - 2.5); rg.gain.linearRampToValueAtTime(0, now + duration);
+  roar.connect(bp).connect(rg).connect(master); roar.start(now); roar.stop(now + duration);
+  // claps
+  for (let i = 0; i < 160; i++) {
+    const t = now + 0.3 + Math.random() * (duration - 2);
+    const s = ctx.createBufferSource(); s.buffer = buf;
+    const hp = ctx.createBiquadFilter(); hp.type = 'bandpass'; hp.frequency.value = 1200 + Math.random() * 1500; hp.Q.value = 1.2;
+    const g = ctx.createGain(); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.25 + Math.random() * .25, t + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.07);
+    const pan = ctx.createStereoPanner ? ctx.createStereoPanner() : null;
+    let node = s.connect(hp).connect(g);
+    if (pan) { pan.pan.value = Math.random() * 2 - 1; node = node.connect(pan); }
+    node.connect(master);
+    s.start(t, Math.random() * 1.5, 0.1);
+  }
+  // "woooo!" shouts
+  for (let i = 0; i < 14; i++) {
+    const t = now + 0.4 + Math.random() * (duration - 3), len = 0.6 + Math.random() * 0.8;
+    const o = ctx.createOscillator(); o.type = 'sawtooth';
+    const base = 380 + Math.random() * 450;
+    o.frequency.setValueAtTime(base, t); o.frequency.linearRampToValueAtTime(base * 1.6, t + len * 0.35); o.frequency.linearRampToValueAtTime(base * 1.1, t + len);
+    const f = ctx.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 1100; f.Q.value = 3;
+    const g = ctx.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.06, t + 0.08); g.gain.linearRampToValueAtTime(0, t + len);
+    o.connect(f).connect(g).connect(master); o.start(t); o.stop(t + len + 0.05);
+  }
+}
+function crowdCheer() {
+  const a = tracks.crowd;
+  if (a.failed) return synthCheer();
+  a.muted = false; a.currentTime = 0; a.volume = 0.8;
+  a.play().catch(() => synthCheer());
+}
+
+/* ---------- gifts ---------- */
+function openGift(gift, cb) {
+  if (gift.classList.contains('open') || gift.classList.contains('shaking')) return;
+  gift.taps = (gift.taps || 0) + 1;
+  if (gift.taps < 3) {               // taps 1 and 2: a quick jiggle + a few sparkles
+    gift.classList.add('shaking');
+    confetti(6 * gift.taps, ['✨','🖤','🩷']);
+    setTimeout(() => gift.classList.remove('shaking'), 250);
+    return;
+  }
+  gift.classList.add('shaking');
+  setTimeout(() => { gift.classList.remove('shaking'); gift.classList.add('open'); cb(); }, 700);
+}
+$('#gift1').addEventListener('click', e => openGift(e.currentTarget, () => {
+  $('#click1').style.display = 'none';
+  $('#got1').classList.add('show');
+  $('#tickets1').classList.add('show');
+  confetti();
+  playSong('deftones', $('#np1'), 'Deftones — “My Own Summer (Shove It)”', 'Deftones My Own Summer (Shove It)');
+  setTimeout(() => { $('#cue').style.visibility = 'visible'; }, 2500);
+  setTimeout(() => $('#got1').scrollIntoView({ behavior: 'smooth', block: 'start' }), 400);
+}));
+$('#gift2').addEventListener('click', e => openGift(e.currentTarget, () => {
+  $('#click2').style.display = 'none';
+  $('#got2').classList.add('show');
+  $('#tickets2').classList.add('show');
+  confetti(90);
+  crowdCheer();
+  setTimeout(() => playSong('staind', $('#np2'), 'Staind — “Mudshovel”', 'Staind Mudshovel'), 1800);
+  setTimeout(() => $('#got2').scrollIntoView({ behavior: 'smooth', block: 'start' }), 400);
+}));
+
+/* reveal sections on scroll */
+const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) en.target.classList.add('in'); }), { threshold: 0.2 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* spice meter */
+const spice = ['Mild?? Who is she.', '2x Spicy — warm-up round 🔥', 'Carbonara — elegant heat 🩷', '3x Spicy — eyes watering, still eating 😭🔥', 'Original — undefeated 💀🔥'];
+$('#ramen').addEventListener('click', () => {
+  const lvl = Math.floor(Math.random() * spice.length);
+  $('#meter').style.width = (30 + lvl * 17.5) + '%';
+  $('#spiceTxt').textContent = spice[lvl];
+});
+$('#chop').addEventListener('click', () => confetti(25, ['🥢','🍜']));
+$('#belle').addEventListener('click', () => confetti(25, ['💃','✨','🩷']));
+$('#metal').addEventListener('click', () => confetti(25, ['🤘','🎸','🖤','💀']));
+</script>
+</body>
+</html>
